@@ -1,0 +1,78 @@
+{
+  "GOODS": {
+    "NOT_FOUND": "Haryt tapylmady.",
+    "CATEGORY_NOT_FOUND": "Kategoriýa tapylmady.",
+    "SUBCATEGORY_NOT_FOUND": "Kiçi kategoriýa tapylmady.",
+    "IN_SUBCATEGORY_NOT_FOUND": "Içki kiçi kategoriýa tapylmady.",
+    "CREATING_ERROR": "Haryt goşulýarka ýalňyşlyk ýüze çykdy.",
+    "UPDATING_ERROR": "Haryt täzelenilýärkä ýalňyşlyk ýüze çykdy.",
+    "DELETING_ERROR": "Haryt silinýärkä ýalňyşlyk ýüze çykdy.",
+    "FETCHING_ERROR": "Harytlar çekilýärkä ýalňyşlyk ýüze çykdy."
+  },
+  "AUTH": {
+    "USER_ALREADY_EXISTS": "Bu telefon belgili ulanyjy eýýäm hasaba alnan.",
+    "OTP_NOT_SENT": "SMS ibermekde ýalňyşlyk ýüze çykdy.",
+    "OTP_EXPIRED": "Iberilen koduň möhleti geçipdir.",
+    "INVALID_OTP": "Iberilen kod nädogry.",
+    "USER_NOT_FOUND": "Ulanyjy tapylmady.",
+    "INVALID_PASSWORD": "Parol nädogry.",
+    "INVALID_REFRESH_TOKEN": "Täzeleme jykgydy (refresh token) güýçsiz ýa-da möhleti dolan.",
+    "TOKEN_REUSE_DETECTED": "Gowuňsyzlyk şübbesi: Güýçsiz jykgyt ulanylyşy anyklandy.",
+    "INTERNAL_ERROR": "Ulgamda näsazlyk ýalňyşlygy ýüze çykdy."
+  },
+  "BASKET": {
+    "ITEM_NOT_FOUND": "Sebetde bu haryt tapylmady.",
+    "EMPTY": "Sebediňiz boş.",
+    "INCREMENT_ERROR": "Haryt sanyny köpeltmekde ýalňyşlyk ýüze çykdy.",
+    "DECREMENT_ERROR": "Haryt sanyny azaltmakde ýalňyşlyk ýüze çykdy.",
+    "FETCHING_ERROR": "Sebet maglumatlaryny çekmekde ýalňyşlyk ýüze çykdy.",
+    "DELETING_ERROR": "Harydy sebetden silmekde ýalňyşlyk ýüze çykdy.",
+    "CLEAR_ERROR": "Sebedi arassalamakda ýalňyşlyk ýüze çykdy."
+  },
+  "BREND": {
+    "NOT_FOUND": "Marka tapylmady.",
+    "CATEGORY_NOT_FOUND": "Marka goşmak üçin berlen kategoriýa tapylmady.",
+    "CREATING_ERROR": "Marka döretmekde ýalňyşlyk ýüze çykdy.",
+    "DELETING_ERROR": "Markany silmekde ýalňyşlyk ýüze çykdy.",
+    "FETCHING_ERROR": "Markalary çekmekde ýalňyşlyk ýüze çykdy.",
+    "GOODS_FETCHING_ERROR": "Marka degişli harytlary çekmekde ýalňyşlyk ýüze çykdy."
+  },
+  "CATEGORY": {
+    "NOT_FOUND": "Kategoriýa tapylmady.",
+    "CREATING_ERROR": "Kategoriýa döretmekde ýalňyşlyk ýüze çykdy.",
+    "UPDATING_ERROR": "Kategoriýany täzelemekde ýalňyşlyk ýüze çykdy.",
+    "DELETING_ERROR": "Kategoriýany silmekde ýalňyşlyk ýüze çykdy.",
+    "FETCHING_ERROR": "Kategoriýalary çekmekde ýalňyşlyk ýüze çykdy.",
+    "HOME_FETCHING_ERROR": "Baş sahypa üçin kategoriýalary çekmekde ýalňyşlyk ýüze çykdy."
+  },
+  "FAVORITE": {
+    "NOT_FOUND": "Halaýanlaryňyzda hiç hili haryt tapylmady.",
+    "UPDATE_ERROR": "Halaýanlary täzelemekde ýalňyşlyk ýüze çykdy.",
+    "FETCHING_ERROR": "Halaýan harytlaryňyzy çekmekde ýalňyşlyk ýüze çykdy."
+  },
+  "IN_SUBCATEGORY": {
+    "NOT_FOUND": "Alt kategoriýa (3-nji dereje) tapylmady.",
+    "SUBCATEGORY_NOT_FOUND": "Baglanyşykly alt kategoriýa (2-nji dereje) tapylmady.",
+    "CREATING_ERROR": "Içki alt kategoriýa döretmekde ýalňyşlyk ýüze çykdy.",
+    "UPDATING_ERROR": "Içki alt kategoriýany täzelemekde ýalňyşlyk ýüze çykdy.",
+    "DELETING_ERROR": "Içki alt kategoriýany silmekde ýalňyşlyk ýüze çykdy."
+  },
+  "ORDER": {
+    "EMPTY_BASKET": "Sargyt etmek üçin sebediňiz boş bolmaly däl.",
+    "MIN_PRICE_LIMIT": "Sargyt etmek üçin iň az mukdar 50 manat bolmalydyr.",
+    "NOT_ENOUGH_STOCK": "Haryt amgarda ýeterlik däl: {name}",
+    "NOT_FOUND": "Sargyt tapylmady.",
+    "HISTORY_NOT_FOUND": "Sargyt taryhyňyz tapylmady.",
+    "CREATING_ERROR": "Sargyt döretmekde ýalňyşlyk ýüze çykdy.",
+    "FETCHING_ERROR": "Sargytlary çekmekde ýalňyşlyk ýüze çykdy.",
+    "STATUS_UPDATE_ERROR": "Sargyt ýagdaýyny täzelemekde ýalňyşlyk ýüze çykdy."
+  },
+  "SUBCATEGORY": {
+    "NOT_FOUND": "Alt kategoriýa tapylmady.",
+    "CATEGORY_NOT_FOUND": "Baglanyşykly esasy kategoriýa tapylmady.",
+    "CREATING_ERROR": "Alt kategoriýa döretmekde ýalňyşlyk ýüze çykdy.",
+    "FETCHING_ERROR": "Alt kategoriýalary çekmekde ýalňyşlyk ýüze çykdy.",
+    "UPDATING_ERROR": "Alt kategoriýany täzelemekde ýalňyşlyk ýüze çykdy.",
+    "DELETING_ERROR": "Alt kategoriýany silmekde ýalňyşlyk ýüze çykdy."
+  }
+}

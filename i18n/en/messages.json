@@ -1,0 +1,78 @@
+{
+    "GOODS": {
+        "NOT_FOUND": "Product not found.",
+        "CATEGORY_NOT_FOUND": "Category not found.",
+        "SUBCATEGORY_NOT_FOUND": "Subcategory not found.",
+        "IN_SUBCATEGORY_NOT_FOUND": "In-subcategory not found.",
+        "CREATING_ERROR": "Error creating goods.",
+        "UPDATING_ERROR": "Error updating good.",
+        "DELETING_ERROR": "Error deleting good.",
+        "FETCHING_ERROR": "Error fetching goods."
+    },
+    "AUTH": {
+        "USER_ALREADY_EXISTS": "User with this phone number already exists.",
+        "OTP_NOT_SENT": "Failed to send OTP SMS.",
+        "OTP_EXPIRED": "OTP code has expired.",
+        "INVALID_OTP": "Invalid OTP code.",
+        "USER_NOT_FOUND": "User not found.",
+        "INVALID_PASSWORD": "Invalid password.",
+        "INVALID_REFRESH_TOKEN": "Refresh token is invalid or has expired.",
+        "TOKEN_REUSE_DETECTED": "Security warning: Token reuse detected.",
+        "INTERNAL_ERROR": "Internal server error occurred."
+    },
+    "BASKET": {
+        "ITEM_NOT_FOUND": "Item not found in basket.",
+        "EMPTY": "Your basket is empty.",
+        "INCREMENT_ERROR": "Error incrementing basket item count.",
+        "DECREMENT_ERROR": "Error decrementing basket item count.",
+        "FETCHING_ERROR": "Error fetching basket data.",
+        "DELETING_ERROR": "Error removing item from basket.",
+        "CLEAR_ERROR": "Error clearing basket."
+    },
+    "BREND": {
+        "NOT_FOUND": "Brand not found.",
+        "CATEGORY_NOT_FOUND": "Category for creating brand not found.",
+        "CREATING_ERROR": "Error creating brand.",
+        "DELETING_ERROR": "Error deleting brand.",
+        "FETCHING_ERROR": "Error fetching brands.",
+        "GOODS_FETCHING_ERROR": "Error fetching goods for brand."
+    },
+    "CATEGORY": {
+        "NOT_FOUND": "Category not found.",
+        "CREATING_ERROR": "Error creating category.",
+        "UPDATING_ERROR": "Error updating category.",
+        "DELETING_ERROR": "Error deleting category.",
+        "FETCHING_ERROR": "Error fetching categories.",
+        "HOME_FETCHING_ERROR": "Error fetching categories for home page."
+    },
+    "FAVORITE": {
+        "NOT_FOUND": "No favorite items found.",
+        "UPDATE_ERROR": "Error updating favorites.",
+        "FETCHING_ERROR": "Error fetching favorite goods."
+    },
+    "IN_SUBCATEGORY": {
+        "NOT_FOUND": "In-subcategory not found.",
+        "SUBCATEGORY_NOT_FOUND": "Parent subcategory not found.",
+        "CREATING_ERROR": "Error creating in-subcategory.",
+        "UPDATING_ERROR": "Error updating in-subcategory.",
+        "DELETING_ERROR": "Error deleting in-subcategory."
+    },
+    "ORDER": {
+        "EMPTY_BASKET": "Your basket is empty. Cannot checkout.",
+        "MIN_PRICE_LIMIT": "Minimum order amount is 50 manat.",
+        "NOT_ENOUGH_STOCK": "Not enough stock for item: {name}",
+        "NOT_FOUND": "Order not found.",
+        "HISTORY_NOT_FOUND": "No order history found.",
+        "CREATING_ERROR": "Error creating order.",
+        "FETCHING_ERROR": "Error fetching orders.",
+        "STATUS_UPDATE_ERROR": "Error updating order status."
+    },
+    "SUBCATEGORY": {
+        "NOT_FOUND": "Subcategory not found.",
+        "CATEGORY_NOT_FOUND": "Parent category not found.",
+        "CREATING_ERROR": "Error creating subcategory.",
+        "FETCHING_ERROR": "Error fetching subcategories.",
+        "UPDATING_ERROR": "Error updating subcategory.",
+        "DELETING_ERROR": "Error deleting subcategory."
+    }   
+}
